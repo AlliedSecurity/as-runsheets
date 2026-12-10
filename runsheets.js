@@ -1,7 +1,7 @@
 /* Allied Security patrol run sheets - data file, format 2.
    Written by the Allied Run Sheet Editor; please edit it there rather than by hand.
    The guard app (v1.8.0+) compiles this data on load. */
-window.RUNS_V2 = {"format":2,"updated":"2026-12-10T06:09:37.213Z","runs":[
+window.RUNS_V2 = {"format":2,"updated":"2026-12-10T06:13:50.901Z","runs":[
  {"key":"A1","label":"Allied 1","shift":"1800-0600","sites":[
   {"id":"a1-rcl-group","name":"RCL Group","addr":"21 Regan St, St Albans VIC 3021","dur":"10 min","req":2,"steps":["Do not enter the site - it is unsafe after hours due to construction","Patrol the outside of the site and check the fence line is intact","Check for trespassers and report any to dispatch"],"keys":[{"s":"B106252"}],"info":["Construction site - external patrol only"]},
   {"id":"a1-chris-body-works","name":"Chris' Body Works","addr":"18-24 Burwood Rd, Sunshine North VIC 3020","dur":"10 min","req":1,"steps":["Conduct an external patrol of the premises","Check all gates are secure and there are no signs of break-in"]},
@@ -44,7 +44,7 @@ window.RUNS_V2 = {"format":2,"updated":"2026-12-10T06:09:37.213Z","runs":[
   {"id":"a1-bridgestone-qts","name":"Bridgestone QTS Factory","addr":"3/89 Boundary Rd, Laverton North VIC 3026","dur":"10 min","req":2,"notBefore":"22:00","steps":["Conduct a patrol of the premises","Check all doors and gates are secure and report any damage or signs of break-in"]},
   {"id":"a1-paddock-to-port-pipe-rd","name":"Paddock To Port (Pipe Rd)","addr":"46 Pipe Rd, Laverton North VIC 3026","dur":"5 min","req":1,"slots":[{"k":"between","a":"18:15","b":"18:30","label":"Gate lock-up"}],"steps":["Lock the front gate","Check the site for damage, graffiti or suspicious activity and report anything found"],"codes":[{"l":"Lock code","v":"1985"}]},
   {"id":"a8-paddock-to-port-fitzgerald-rd","name":"Paddock To Port (Fitzgerald Rd)","addr":"219-223 Fitzgerald Rd, Laverton North VIC 3026","dur":"5 min","req":2,"slots":[{"k":"between","a":"21:00","b":"21:30","label":"Gate lock-up"}],"steps":["Patrol 1: lock both sets of gates on either side of the warehouse with the combination locks","Check the site for damage, graffiti or suspicious activity and report anything found"],"codes":[{"l":"Gate combination locks","v":"1964 or 3026"}]},
-  {"id":"a1-techwool-trading","name":"Techwool Trading","addr":"290 Boundary Rd, Derrimut VIC 3030","dur":"10 min","req":2,"steps":["Conduct an external check of the premises","Check all gates and doors are secure and there is no damage to the property"],"keys":[{"s":"BS196981"}]}
+  {"id":"a1-techwool-trading","name":"Techwool Trading","addr":"290 Boundary Rd, Derrimut VIC 3030","dur":"10 min","req":2,"steps":["Conduct an external check of the premises","Check all gates and doors are secure and there is no damage to the property"]}
  ]},
  {"key":"A9","label":"Allied 9 Boroondara","shift":"1630-0030","sites":[
   {"id":"maranoa","name":"Maranoa Gardens & Beckett Park Tower","addr":"30 Parring Rd, Balwyn VIC 3103","dur":"30 min","req":1,"slots":[{"k":"between","a":"19:45","b":"20:00","label":"1945-2000"}],"steps":["Start lockup from 1945","Lock up of Maranoa Gardens and the Beckett Park Tower","Follow the instructions and photos closely in the SafetyCulture report","Do not lock the Parring Rd (car park) gate - A13 will lock this later in the night"],"keys":[{"s":"BS196867"}]},
