@@ -1,7 +1,7 @@
 /* Allied Security patrol run sheets - data file, format 2.
    Written by the Allied Run Sheet Editor; please edit it there rather than by hand.
    The guard app (v1.8.0+) compiles this data on load. */
-window.RUNS_V2 = {"format":2,"updated":"2026-12-20T23:07:31.382Z","runs":[
+window.RUNS_V2 = {"format":2,"updated":"2026-12-20T23:12:30.964Z","runs":[
  {"key":"A1","label":"Allied 1","shift":"1800-0600","sites":[
   {"id":"a1-rcl-group","name":"RCL Group","addr":"21 Regan St, St Albans VIC 3021","dur":"10 min","req":2,"steps":["Do not enter the site - it is unsafe after hours due to construction","Patrol the outside of the site and check the fence line is intact","Check for trespassers and report any to dispatch"],"keys":[{"s":"B106252"}],"info":["Construction site - external patrol only"]},
   {"id":"a1-chris-body-works","name":"Chris' Body Works","addr":"18-24 Burwood Rd, Sunshine North VIC 3020","dur":"10 min","req":1,"steps":["Conduct an external patrol of the premises","Check all gates are secure and there are no signs of break-in"]},
@@ -228,6 +228,6 @@ window.RUNS_V2 = {"format":2,"updated":"2026-12-20T23:07:31.382Z","runs":[
   {"id":"brooklyn-site","name":"Brooklyn Site","addr":"459 Somerville Road, Brooklyn","req":3,"steps":["22 December until 3 January."]},
   {"id":"tottenham-site","name":"Tottenham Site","addr":"31–39 Frederick Street, Tottenham","req":3,"steps":["22 December until 10 January."]},
   {"id":"north-car-park","name":"NORTH CAR PARK","addr":"555 FLINDER STREET MELBOURNE","req":1,"steps":["CHECK ALL THE CAR PARK LEVEL . WALK THRU FIRE STAIRS AND MAKE SURE NO HOMELESS PERSON ON SITE"]},
-  {"id":"the-avenue-hospital","name":"THE AVENUE HOSPITAL","addr":"40 The Avenue, Windsor VIC 3181","req":1,"steps":["All 14 doors need to be checked and locked, if not contact After Hrs Co Ordinator 9526 5347\n\nContact After Hrs Co Ordinator (AHC) every visit and make welfare check 9526 5347, if not contact made after several attemps then enter through door 11 and check on AHC"],"keys":[{"s":"ALLIED 4 RUN CHAIN SEAL# B106746"}]}
+  {"id":"the-avenue-hospital","name":"THE AVENUE HOSPITAL","addr":"40 The Avenue, Windsor VIC 3181","req":1,"steps":["All 14 doors need to be checked and locked, if not contact After Hrs Co Ordinator 9526 5347\n\nContact After Hrs Co Ordinator (AHC) every visit and make welfare check 9526 5347, if not contact made after several attemps then enter through door 11 and check on AHC"],"keys":[{"s":"ALLIED 4 RUN CHAIN SEAL# B106746"}],"info":["STARTING FROM 24-12-2026 UNTIL 04-1-2026"]}
  ]}
 ]};
