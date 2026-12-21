@@ -1,7 +1,7 @@
 /* Allied Security patrol run sheets - data file, format 2.
    Written by the Allied Run Sheet Editor; please edit it there rather than by hand.
    The guard app (v1.8.0+) compiles this data on load. */
-window.RUNS_V2 = {"format":2,"updated":"2026-12-21T05:37:54.294Z","runs":[
+window.RUNS_V2 = {"format":2,"updated":"2026-12-21T05:42:43.021Z","runs":[
  {"key":"A1","label":"Allied 1","shift":"1800-0600","sites":[
   {"id":"a1-rcl-group","name":"RCL Group","addr":"21 Regan St, St Albans VIC 3021","dur":"10 min","req":2,"steps":["Do not enter the site - it is unsafe after hours due to construction","Patrol the outside of the site and check the fence line is intact","Check for trespassers and report any to dispatch"],"keys":[{"s":"B106252"}],"info":["Construction site - external patrol only"]},
   {"id":"a1-chris-body-works","name":"Chris' Body Works","addr":"18-24 Burwood Rd, Sunshine North VIC 3020","dur":"10 min","req":1,"steps":["Conduct an external patrol of the premises","Check all gates are secure and there are no signs of break-in"]},
@@ -224,7 +224,7 @@ window.RUNS_V2 = {"format":2,"updated":"2026-12-21T05:37:54.294Z","runs":[
   {"id":"m1-quantin-binnah-community-centre","name":"Quantin Binnah Community Centre","addr":"61 Thames Boulevard, Werribee VIC 3030","dur":"8 min","req":1,"steps":["Conduct a full external patrol of all buildings and the surrounding grounds","Check that every door, window, roller door and gate is closed, locked and secure","Inspect for damage, graffiti, or signs of forced or attempted entry, and photograph anything found","Report any suspicious persons, vehicles or activity to dispatch immediately - do not approach if it is unsafe","Record your findings in the SafetyCulture report before leaving the site"],"keys":[{"s":"BS196882"}]}
  ]},
  {"key":"A12","label":"A12","shift":"0800-0200","sites":[
-  {"id":"bertie-street-office","name":"Bertie Street Office","addr":"6/153 Bertie Street, Port Melbourne","req":3,"steps":["Check front door / general check at the front of office check the whole site boundry as per agreed checks AM/PM"],"info":["From the night of 22 December until 3 January."]},
+  {"id":"bertie-street-office","name":"Bertie Street Office","addr":"6/153 Bertie Street, Port Melbourne","req":3,"steps":["Check front door / general check at the front of office check the whole site boundry as per agreed checks AM/PM","22 December until 3 January."],"info":["From the night of 22 December until 3 January."]},
   {"id":"brooklyn-site","name":"Brooklyn Site","addr":"459 Somerville Road, Brooklyn","req":3,"steps":["22 December until 3 January.","Check gate fence line and fence rear of the property as per agreed checks AM/PM. This yard will have machines parked on-site close to the front gate; please make sure the guard is thorough in their daily/nightly checks."]},
   {"id":"tottenham-site","name":"Tottenham Site","addr":"31–39 Frederick Street, Tottenham","req":3,"steps":["22 December until 10 January.","Transport Yard, check gates, buildings, workshop and fenceline, there will be some activity with trucks movement."]},
   {"id":"north-car-park","name":"NORTH CAR PARK","addr":"555 FLINDER STREET MELBOURNE","req":1,"steps":["CHECK ALL THE CAR PARK LEVEL . WALK THRU FIRE STAIRS AND MAKE SURE NO HOMELESS PERSON ON SITE"]},
