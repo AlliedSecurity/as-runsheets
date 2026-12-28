@@ -1,7 +1,7 @@
 /* Allied Security patrol run sheets - data file, format 2.
    Written by the Allied Run Sheet Editor; please edit it there rather than by hand.
    The guard app (v1.8.0+) compiles this data on load. */
-window.RUNS_V2 = {"format":2,"updated":"2026-12-28T07:09:05.970Z","runs":[
+window.RUNS_V2 = {"format":2,"updated":"2026-12-28T20:31:22.777Z","runs":[
  {"key":"A1","label":"Allied 1","shift":"1800-0600","sites":[
   {"id":"a1-rcl-group","name":"RCL Group","addr":"21 Regan St, St Albans VIC 3021","dur":"10 min","req":2,"steps":["Do not enter the site - it is unsafe after hours due to construction","Patrol the outside of the site and check the fence line is intact","Check for trespassers and report any to dispatch"],"keys":[{"s":"B106252"}],"info":["Construction site - external patrol only"]},
   {"id":"a1-chris-body-works","name":"Chris' Body Works","addr":"18-24 Burwood Rd, Sunshine North VIC 3020","dur":"10 min","req":1,"steps":["Conduct an external patrol of the premises","Check all gates are secure and there are no signs of break-in"]},
@@ -100,7 +100,8 @@ window.RUNS_V2 = {"format":2,"updated":"2026-12-28T07:09:05.970Z","runs":[
   {"id":"mclean","name":"Mclean Demo Partners","addr":"312 Burwood Rd, Hawthorn VIC 3122","dur":"10 min","req":1,"steps":["1x external check of property","Check all doors","Check to ensure gates are secure and that there are no signs of break & enter"]},
   {"id":"freeway","name":"Freeway Golf Course","addr":"47-49 Columba St, Balwyn North VIC 3104","dur":"7 min","req":2,"steps":["2x external patrols","Perform external perimeter check","Ensure the site is secured and there is no new damage/graffiti","Move on any homeless persons","Only perform an internal patrol if suspicious activity is found - otherwise not required"],"keys":[{"s":"BS196867"}]},
   {"id":"kewdepot","name":"Kew Depot","addr":"31 Hutchinson Dr, Kew VIC 3101","dur":"7 min","req":2,"minGap":180,"steps":["2x external patrols, at least 3 hours apart","Perform external perimeter check","Ensure the site is secured and there is no new damage/graffiti","Move on any homeless persons","Only perform an internal patrol if suspicious activity is found - otherwise not required"],"keys":[{"s":"BS196867"}]},
-  {"id":"site25","name":"185-187 Manningham Rd, Templestowe","addr":"185-187 Manningham Rd, Templestowe VIC 3106","dur":"10 min","req":2,"minGap":90,"steps":["External check","Ensure all buildings are secured","Report any damage/graffiti or homeless/suspicious persons"],"contacts":[{"n":"Linda Pollard (Charter Hall)","p":"0472 648 178"}]}
+  {"id":"site25","name":"185-187 Manningham Rd, Templestowe","addr":"185-187 Manningham Rd, Templestowe VIC 3106","dur":"10 min","req":2,"minGap":90,"steps":["External check","Ensure all buildings are secured","Report any damage/graffiti or homeless/suspicious persons"],"contacts":[{"n":"Linda Pollard (Charter Hall)","p":"0472 648 178"}]},
+  {"id":"residence-copy","name":"residence","addr":"5 thackray st balwyn north","req":2,"steps":["Please check for any forced entry to the perimeter fence, basement garage and front of property (there is no access from the back of the property), as well as identify any unusual behaviour in the street. staring from 29-01-2026 until 03-01-2027"]}
  ]},
  {"key":"A11","label":"Allied 11 SE","shift":"1800-0600","sites":[
   {"id":"aerob","name":"AE Roberts","addr":"8/12 Viewtech Pl, Rowville VIC 3178","dur":"10 min","req":3,"steps":["3x intermediate patrol","Check all doors and ensure they are secured"],"keys":[{"s":"B106912"}]},
